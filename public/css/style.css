@@ -1,0 +1,11 @@
+/* Centraliza o texto dos cabeçalhos da tabela */
+
+body {
+    padding-top: 50px;
+    /* Ajuste conforme a altura da sua navbar */
+}
+
+th {
+    text-align: center;
+    vertical-align: middle;
+}
